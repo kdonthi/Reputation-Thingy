@@ -1,0 +1,20 @@
+{
+  "name": "zkemail-reputation-service",
+  "version": "1.0.0",
+  "description": "ZK Email service for reputation scoring system",
+  "type": "module",
+  "main": "zkemail-service.js",
+  "scripts": {
+    "start": "node zkemail-service.js",
+    "test": "node test-zkemail.js"
+  },
+  "dependencies": {
+    "@zk-email/sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "keywords": ["zk-email", "reputation", "blockchain", "zero-knowledge"],
+  "author": "Your Name",
+  "license": "MIT"
+}
